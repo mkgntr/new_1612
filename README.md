@@ -91,3 +91,16 @@ python3 scripts/update_sign_theme2_mr.py --variant pz2 --input "source/МР (В�
 python3 scripts/update_sign_theme2_mr.py --variant pz3 --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
 python3 scripts/update_sign_theme2_mr.py --variant pz4 --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
 ```
+
+### Тема 3 «Ориентирование на местности» — одна разработка
+
+| Документ | Вид занятия | Часы | Вопросы | Нормативы |
+|---|---|---|---|---|
+| `МР (Военная топография) 3.1 (ПЗ).docx` | практическое | 4 | 5 | «Определение магнитного азимута на местный предмет»; «Ориентирование по карте и определение точки стояния»; «Движение по азимутам» |
+
+Генерация (`scripts/update_sign_theme3_mr.py`, вход — `source/МР (Военная
+топография) 1.1 (ГЗ).docx`):
+
+```bash
+python3 scripts/update_sign_theme3_mr.py --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
+```
