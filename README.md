@@ -44,6 +44,8 @@ python3 scripts/update_mr.py
 
 ## Серия для военнослужащих-связистов
 
+Раздел «II. Учебные материалы» в разработках серии изложен в научно-методическом стиле (определения, классификации, точностные характеристики, обоснование нормативных допусков); все нормативы Сборника нормативов по боевой подготовке Сухопутных войск (раздел «Военная топография») оформлены таблицами: условия выполнения, показатели времени по оценкам «отлично»/«хорошо»/«удовлетворительно», допустимые ошибки. Входной шаблон — `source/МР (БпЛА) 1.1 (ГЗ).docx`.
+
 Тема 1 «Условные знаки топографических карт. Изучение рельефа местности
 по топографической карте» — три методические разработки в
 `output/связисты/`, содержание ориентировано на задачи организации и
@@ -58,13 +60,12 @@ python3 scripts/update_mr.py
 | `МР (Военная топография) 1.2 (ПЗ).docx` | практическое | 2 | 3 | №2 «Чтение карты» |
 | `МР (Военная топография) 1.3 (ПЗ).docx` | практическое | 2 | 2 | №9 «Определение по карте высот, взаимной видимости точек и крутизны скатов» |
 
-Генерация (`scripts/update_sign_theme1_mr.py`, вход — `source/МР (Военная
-топография) 1.1 (ГЗ).docx`):
+Генерация (`scripts/update_sign_theme1_mr.py`):
 
 ```bash
-python3 scripts/update_sign_theme1_mr.py --variant gz  --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
-python3 scripts/update_sign_theme1_mr.py --variant pz1 --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
-python3 scripts/update_sign_theme1_mr.py --variant pz2 --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
+python3 scripts/update_sign_theme1_mr.py --variant gz
+python3 scripts/update_sign_theme1_mr.py --variant pz1
+python3 scripts/update_sign_theme1_mr.py --variant pz2
 ```
 
 Показатели нормативов приведены ориентировочно и уточняются по
@@ -81,15 +82,14 @@ python3 scripts/update_sign_theme1_mr.py --variant pz2 --input "source/МР (В�
 | `МР (Военная топография) 2.4 (ПЗ).docx` | практическое | 2 | 1 | — (Сборник не содержит норматива на подготовку карты) |
 | `МР (Военная топография) 2.5 (ПЗ).docx` | практическое | 2 | 3 | №12 «Нанесение элементов боевого порядка на карту со слов» |
 
-Генерация (`scripts/update_sign_theme2_mr.py`, вход — `source/МР (Военная
-топография) 1.1 (ГЗ).docx`):
+Генерация (`scripts/update_sign_theme2_mr.py`):
 
 ```bash
-python3 scripts/update_sign_theme2_mr.py --variant gz  --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
-python3 scripts/update_sign_theme2_mr.py --variant pz1 --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
-python3 scripts/update_sign_theme2_mr.py --variant pz2 --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
-python3 scripts/update_sign_theme2_mr.py --variant pz3 --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
-python3 scripts/update_sign_theme2_mr.py --variant pz4 --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
+python3 scripts/update_sign_theme2_mr.py --variant gz
+python3 scripts/update_sign_theme2_mr.py --variant pz1
+python3 scripts/update_sign_theme2_mr.py --variant pz2
+python3 scripts/update_sign_theme2_mr.py --variant pz3
+python3 scripts/update_sign_theme2_mr.py --variant pz4
 ```
 
 ### Тема 3 «Ориентирование на местности» — одна разработка
@@ -98,9 +98,8 @@ python3 scripts/update_sign_theme2_mr.py --variant pz4 --input "source/МР (В�
 |---|---|---|---|---|
 | `МР (Военная топография) 3.1 (ПЗ).docx` | практическое | 4 | 5 | №1 «Определение направления на местности»; №5 «Ориентирование по карте»; №3 «Подготовка данных для движения по азимутам» и №4 «Движение по азимутам» |
 
-Генерация (`scripts/update_sign_theme3_mr.py`, вход — `source/МР (Военная
-топография) 1.1 (ГЗ).docx`):
+Генерация (`scripts/update_sign_theme3_mr.py`):
 
 ```bash
-python3 scripts/update_sign_theme3_mr.py --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
+python3 scripts/update_sign_theme3_mr.py
 ```
