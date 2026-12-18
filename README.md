@@ -44,6 +44,14 @@ python3 scripts/update_mr.py
 
 ## Серия для военнослужащих-артиллеристов
 
+Во всех МР серии раздел «II. Учебные материалы» изложен в
+научно-методическом стиле (определения, классификации, точностные
+характеристики приборов и способов, расчётные зависимости) и дополнен
+справочными сведениями. Нормативы Сборника оформлены таблицами
+(условия выполнения, показатели времени и результатов по категориям
+обучаемых и оценкам, допустимые ошибки); показатели приведены
+ориентировочно и уточняются по действующему изданию сборника.
+
 Тема 1 «Местность как элемент боевой обстановки. Источники информации
 о местности. Сущность ориентирования на местности. Системы координат
 топографической карты» — две методические разработки в
@@ -60,8 +68,8 @@ python3 scripts/update_mr.py
 топография) 1.1 (ГЗ).docx`):
 
 ```bash
-python3 scripts/update_art_theme1_mr.py --variant gz --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
-python3 scripts/update_art_theme1_mr.py --variant pz --input "source/МР (Военная топография) 1.1 (ГЗ).docx"
+python3 scripts/update_art_theme1_mr.py --variant gz
+python3 scripts/update_art_theme1_mr.py --variant pz
 ```
 
 Тема 2 «Изучение рельефа местности по топографической карте» — две
@@ -74,12 +82,12 @@ python3 scripts/update_art_theme1_mr.py --variant pz --input "source/МР (Во�
 | `МР (Военная топография) 2.1 (ГЗ).docx` | групповое | 2 | 3 | — |
 | `МР (Военная топография) 2.2 (ПЗ).docx` | практическое | 2 | 3 | №2 «Чтение карты»; №9 «Определение по карте высот, взаимной видимости точек и крутизны скатов» |
 
-Генерация (`scripts/update_art_theme2_mr.py`, вход — шаблон
-`/tmp/mr_gz_11.docx`):
+Генерация (`scripts/update_art_theme2_mr.py`, вход —
+`source/МР (БпЛА) 1.1 (ГЗ).docx`):
 
 ```bash
-python3 scripts/update_art_theme2_mr.py --variant gz --input /tmp/mr_gz_11.docx
-python3 scripts/update_art_theme2_mr.py --variant pz --input /tmp/mr_gz_11.docx
+python3 scripts/update_art_theme2_mr.py --variant gz
+python3 scripts/update_art_theme2_mr.py --variant pz
 ```
 
 Тема 3 «Основы топогеодезической привязки» — три методические
@@ -95,13 +103,13 @@ python3 scripts/update_art_theme2_mr.py --variant pz --input /tmp/mr_gz_11.docx
 | `МР (Военная топография) 3.2-4 (ПЗ).docx` | практическое | 6 | 3 | №1 «Определение направления на местности»; №10 «Определение координат целей»; №19 «Контроль работы навигационной аппаратуры» |
 | `МР (Военная топография) 3.5 (ПЗ).docx` | практическое | 6 | 4 | №10 «Определение координат целей»; №19 «Контроль работы навигационной аппаратуры» |
 
-Генерация (`scripts/update_art_theme3_mr.py`, вход — шаблон
-`/tmp/mr_gz_11.docx`):
+Генерация (`scripts/update_art_theme3_mr.py`, вход —
+`source/МР (БпЛА) 1.1 (ГЗ).docx`):
 
 ```bash
-python3 scripts/update_art_theme3_mr.py --variant gz --input /tmp/mr_gz_11.docx
-python3 scripts/update_art_theme3_mr.py --variant pz24 --input /tmp/mr_gz_11.docx
-python3 scripts/update_art_theme3_mr.py --variant pz5 --input /tmp/mr_gz_11.docx
+python3 scripts/update_art_theme3_mr.py --variant gz
+python3 scripts/update_art_theme3_mr.py --variant pz24
+python3 scripts/update_art_theme3_mr.py --variant pz5
 ```
 
 Показатели нормативов приведены ориентировочно и уточняются по
